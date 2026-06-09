@@ -2,6 +2,10 @@
 
 ScoreKeeper is a simple Flutter scoreboard app for two players or teams. It is designed for casual games such as billiards, badminton, table tennis, and other score-based activities.
 
+## Screenshot
+
+![ScoreKeeper screenshot](docs/screenshot.png)
+
 ## Features
 
 - Two-player scoreboard
